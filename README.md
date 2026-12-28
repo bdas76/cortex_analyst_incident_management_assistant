@@ -88,10 +88,4 @@ Run `cleanup/cleanup_objects.sql` (drops the schema, database and warehouse). Th
 - Keeping AI costs under control with resource monitors
 ## More from DeeptiBuilds
 
-I build real Snowflake, data engineering and Gen AI projects every week and share the code here.
 
-[![YouTube](https://img.shields.io/badge/YouTube-@DeeptiBuilds-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DeeptiBuilds)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepti%20Agrawal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deeptiagrawal29)
-[![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@deepti.agl2912)
-
-If this helped, a ⭐ on the repo helps other people find it.
